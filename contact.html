@@ -1,0 +1,88 @@
+<!--Filename - contact.html-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <title>ContactUs</title>
+</head>
+<body>
+    <header>
+      <nav id="navbar" class="navbar">
+        <div class="nav-left">
+          <img src="Nkomo Logo.png" alt="Logo" class="logo" />
+          <ul id="navcontent">
+            <li><a href="Homepage.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav-right">
+          <input type="text" placeholder="Search for meals..." class="search-bar"/>
+          <a href="#"><i class="fa fa-user"></i></a>
+          <a href="#"><i class="fa fa-shopping-cart"></i></a>
+        </div>
+      </nav>
+    </header>
+    <div id="ContactUs">
+        <h1 class="cont">Contact Us</h1>
+        <form action="#">
+            <div class="form-shape">
+                <label for="query">
+                    Type of Query
+                </label>
+                <select name="myQuery" id="query">
+                    <option value="sel" selected>
+                        Select
+                    </option>
+                    <option value="ord">
+                        Order related Issues
+                    </option>
+                    <option value="Site">
+                        Site related Issues
+                    </option>
+                    <option value="fed">
+                        Complaint related Issues
+                    </option>
+                    <option value="others">
+                        Others
+                    </option>
+                </select>
+            </div>
+            <div class="form-shape">
+                <label for="name">Name</label>
+                <input type="text" name="myName" id="name"
+                    placeholder="Enter your Name">
+            </div>
+            <div class="form-shape">
+                <label for="email">Email-Id</label>
+                <input type="email" name="myEmail" id="email"
+                    placeholder="Enter your email">
+            </div>
+            <div class="form-shape">
+                <label for="pho">Phone Number</label>
+                <input type="phone" name="myPhone" id="pho"
+                    placeholder="Enter your Phone no">
+            </div>
+            <div id="radio">
+                Are you a member of the KwaMashu Community:
+                Yes <input type="radio" name="eligible">
+                No <input type="radio" name="eligible">
+            </div>
+            <div class="form-shape">
+                <label for="message">
+                    Elaborate your query
+                </label>
+                <textarea name="mesg" id="message" cols="30" rows="10">
+				</textarea>
+            </div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </div>
+    <footer>
+  Copyright 2020-2021 OnlineFoodShop. All rights are reserved.
+</footer>
+</body>
+</html>
